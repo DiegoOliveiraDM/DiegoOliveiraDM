@@ -59,9 +59,8 @@ demonstrates shared domain rules, local-first persistence boundaries,
 Flow-based synchronization state, failure handling, and common tests across
 Android, iOS, and JVM targets.
 
-<a href="https://github.com/DiegoOliveiraDM/kmm-offline-first-visits">
-  <img alt="KMM Offline-First Customer Visits repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=DiegoOliveiraDM&repo=kmm-offline-first-visits&theme=github_dark&hide_border=true">
-</a>
+[![View repository](https://img.shields.io/badge/View_Repository-KMM_Offline--First_Visits-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DiegoOliveiraDM/kmm-offline-first-visits)
+[![CI](https://github.com/DiegoOliveiraDM/kmm-offline-first-visits/actions/workflows/ci.yml/badge.svg)](https://github.com/DiegoOliveiraDM/kmm-offline-first-visits/actions/workflows/ci.yml)
 
 ## How I Work
 
